@@ -31,6 +31,10 @@ https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 #EXTVLCOPT:file-caching=1000
 #EXTVLCOPT:network-caching=3333
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
+# EXTINF : 0, History Channel
+# EXTGRP : Documentales
+# EXTVLCOPT : almacenamiento en caché de red = 1000
+http://181.78.79.131:8000/play/a0st
 #EXTINF:-1,STAR HD
 #EXTVLCOPT:file-caching=1000
 #EXTVLCOPT:network-caching=3333
@@ -1098,10 +1102,6 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa
 #EXTVLCOPT:file-caching=1000
 #EXTVLCOPT:network-caching=3333
 http://181.78.79.131:8000/play/a0sw
-#EXTINF:-1, History
-#EXTVLCOPT:file-caching=1000
-#EXTVLCOPT:network-caching=3333
-http://181.78.79.131:8000/play/a0st
 #EXTINF:-1, ATV
 #EXTVLCOPT:file-caching=1000
 #EXTVLCOPT:network-caching=3333
