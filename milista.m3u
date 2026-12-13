@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:18, RTL Best
+#EXTVLCOPT:file-caching=1000
+#EXTVLCOPT:network-caching=3333
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist_video.m3u8
 #EXTINF:-1, Cine familiar
 #EXTVLCOPT:file-caching=1000
 #EXTVLCOPT:network-caching=3333
@@ -31,7 +35,7 @@ https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
 #EXTVLCOPT:file-caching=1000
 #EXTVLCOPT:network-caching=3333
 https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8
-# EXTINF : 0, History Channel
+# EXTINF : -1, History Channel
 # EXTGRP : Documentales
 # EXTVLCOPT : almacenamiento en caché de red = 1000
 http://181.78.79.131:8000/play/a0st
@@ -526,10 +530,6 @@ https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
 #EXTVLCOPT:file-caching=1000
 #EXTVLCOPT:network-caching=3333
 https://xumo-xumoent-ch824-d4q5c.fast.nbcuni.com/live/master.m3u8
-#EXTINF:18, TRL Best
-#EXTVLCOPT:file-caching=1000
-#EXTVLCOPT:network-caching=3333
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S76960628/OEPHRUIctA0M/playlist_video.m3u8
 #EXTINF:0, America TV
 #EXTVLCOPT:file-caching=1000
 #EXTVLCOPT:network-caching=3333
